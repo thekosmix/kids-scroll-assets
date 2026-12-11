@@ -1,0 +1,10 @@
+title = "Kids Scroll Assets Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Scanner definitions and intentional public assets"
+paths = [
+  '''^scripts/check-security-leaks\.cjs$'''
+]
