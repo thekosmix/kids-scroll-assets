@@ -1,0 +1,28 @@
+# Secrets & Local Config (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+config.local.json
+credentials/
+.auth/
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*service-account*.json
+*client_secret*.json
+
+# Dependencies, Logs, OS & Editor
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
